@@ -1,0 +1,124 @@
+/* Purple Solid Color Variables */
+:root {
+  --bg-color: #f2eafc;        /* Soft lavender background */
+  --container-bg: #ffffff;    /* White cards or sections */
+  --primary-color: #7a4fff;   /* Main headings & buttons */
+  --secondary-color: #b18aff; /* Sub-headings, links */
+  --text-color: #2c1f4a;      /* Main text */
+  --text-muted: #6b4f8c;      /* Secondary text */
+  --accent1: #ff99ff;         /* Highlights */
+  --accent2: #6359c7;         /* Hover/extra accents */
+  --shadow-color: rgba(114, 76, 197, 0.25); /* Soft purple shadow */
+}
+
+/* Reset defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body and container */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  text-align: center;
+}
+
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: var(--container-bg);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px var(--shadow-color);
+}
+
+/* Header styles */
+header h1 {
+  color: var(--primary-color);
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+  text-shadow: 1px 1px 3px var(--accent1);
+}
+
+header h2 {
+  color: var(--secondary-color);
+  margin-bottom: 20px;
+}
+
+/* Hero images */
+.hero img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 25px var(--shadow-color);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero img:hover {
+  transform: scale(1.04);
+  box-shadow: 0 10px 30px var(--accent2);
+}
+
+/* Content text */
+.content p {
+  margin-bottom: 15px;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--text-color);
+}
+
+.content ul {
+  list-style: disc;
+  display: inline-block;
+  text-align: left;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.content li {
+  margin-bottom: 8px;
+  color: var(--text-muted);
+}
+
+/* Links */
+a {
+  color: var(--secondary-color);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--accent2);
+  text-decoration: underline;
+}
+
+/* Buttons */
+button {
+  background-color: var(--primary-color);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 6px 15px var(--shadow-color);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  background-color: var(--accent2);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px var(--accent2);
+}
+
+/* Footer */
+footer p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-top: 20px;
+}
